@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Link from 'next/link';
 import { supabase } from '../lib/supabase';
 import { TrackedUser } from '../types';
 import { 
@@ -489,7 +490,7 @@ export default function Dashboard() {
         <div className="footer-links">
           <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" className="footer-link">LeetCode</a>
           <span style={{ color: 'var(--border-color)' }}>•</span>
-          <a href="/admin" className="footer-link">Admin Console</a>
+          <Link href="/admin" className="footer-link">Admin Console</Link>
         </div>
         <div>
           LeetCode Daily Tracker • Designed as a premium macOS internal tool.

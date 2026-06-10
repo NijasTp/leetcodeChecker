@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Link from 'next/link';
 import { supabase } from '../../lib/supabase';
 import { TrackedUser } from '../../types';
 import { 
@@ -620,7 +621,7 @@ export default function AdminPage() {
               fontSize: '0.8125rem'
             }}
           >
-            No active tracked developers in database. Click "Add User" above.
+            No active tracked developers in database. Click &quot;Add User&quot; above.
           </div>
         ) : (
           users.map((user) => {
@@ -781,7 +782,7 @@ export default function AdminPage() {
         <div className="footer-links">
           <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" className="footer-link">LeetCode</a>
           <span style={{ color: 'var(--border-color)' }}>•</span>
-          <a href="/" className="footer-link">Public Dashboard</a>
+          <Link href="/" className="footer-link">Public Dashboard</Link>
         </div>
         <div>
           LeetCode Daily Console • Secure Administrator Access.
